@@ -1,5 +1,5 @@
 const API_URL = "https://script.google.com/macros/s/AKfycbxCWPnKUHgPnkua-6rzjjq9_PUD6FyhWQbrNkx0ZhZ2Vx2dZG5yXpwdAHbEPQ5VoDyO/exec";
-const NO_WA = "6281234567890";
+const NO_WA = "0881010740866";
 let allData = [];
 let katAktif = 'Semua';
 const filterEl = document.getElementById('filter');
